@@ -1046,12 +1046,14 @@ textarea {
 .site-card { position: relative; }
 .site-card--red::before,
 .site-card--blue::before,
-.site-card--green::before {
+.site-card--green::before,
+.site-card--ink::before {
   content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
 }
 .site-card--red::before   { background: #94402a; }   /* 层林尽染 · 枫丹 */
 .site-card--blue::before  { background: #2f5d7c; }   /* 学海无涯 · 苍蓝 */
 .site-card--green::before { background: #2f4a45; }   /* 雾里楼台 · 苍绿 */
+.site-card--ink::before   { background: #c73e1d; }   /* WORDCRAFT · 朱砂 */
 .site-card-note { display: block; margin-top: 5px; font-size: 12px; color: var(--ink-3); }
 
 /* 日常两块的内容容器 */
